@@ -1,0 +1,73 @@
+// PALIMPSEST — the four memories and their eight seams each.
+// Coordinates live in a 640x420 record space mapped onto each panel;
+// the diorama art itself is 1264x848 and is shown unaltered.
+export const CASES = [
+  {
+    id: 'moon-city', number: '01', short: 'Lost Moon',
+    title: 'The City That Forgot Its Moon',
+    note: 'The moon appears in the first record. The second swears the sky was empty.',
+    story: 'The city still dreams beneath a moon it can no longer name.',
+    seconds: 105, base: 'city-memory.jpg', altered: 'city-memory-altered.png',
+    seams: [
+      { id: 'moon', label: 'The moon has vanished from the night sky', x: 451, y: 72, r: 20 },
+      { id: 'lantern', label: 'The bridge lantern has gone dark', x: 210, y: 217, r: 18 },
+      { id: 'clock', label: 'The tower clock shows another hour', x: 273, y: 107, r: 20 },
+      { id: 'round-window', label: 'A ground-floor window has turned circular', x: 365, y: 216, r: 18 },
+      { id: 'dark-window', label: 'One upstairs window has gone dark', x: 397, y: 189, r: 16 },
+      { id: 'flower', label: 'One garden bloom has changed colour', x: 178, y: 239, r: 15 },
+      { id: 'bird', label: 'A paper bird has joined the flock', x: 390, y: 111, r: 16 },
+      { id: 'smoke', label: 'A chimney now sends up a wisp of smoke', x: 431, y: 119, r: 16 },
+    ],
+  },
+  {
+    id: 'borrowed-orchard', number: '02', short: 'Borrowed Shadows',
+    title: 'The Orchard of Borrowed Shadows',
+    note: 'The gardener insists every shadow belongs to a tree. The pond remembers otherwise.',
+    story: 'At dawn, the orchard returned every shadow to its owner — except one.',
+    seconds: 100, base: 'orchard-memory.jpg', altered: 'orchard-memory-altered.png',
+    seams: [
+      { id: 'gate', label: 'The stone gate has lost its arch', x: 400, y: 201, r: 21 },
+      { id: 'fruit-missing', label: 'A golden fruit is missing from the branch', x: 238, y: 163, r: 18 },
+      { id: 'lotus', label: 'A blue lotus has appeared in the pond', x: 142, y: 292, r: 17 },
+      { id: 'mushroom', label: 'One mushroom has vanished from the bank', x: 250, y: 314, r: 18 },
+      { id: 'lantern', label: 'The hanging lantern has forgotten its flame', x: 310, y: 215, r: 18 },
+      { id: 'fruit-color', label: 'A red fruit has turned blue', x: 152, y: 105, r: 17 },
+      { id: 'moth', label: 'The moth remembers a different wing colour', x: 245, y: 211, r: 17 },
+      { id: 'lily-pad', label: 'A lily pad has turned violet', x: 220, y: 288, r: 17 },
+    ],
+  },
+  {
+    id: 'undersea-lighthouse', number: '03', short: 'Drowned Beacon',
+    title: 'The Lighthouse Beneath the Sea',
+    note: 'No ship has passed this reef in a hundred years. One record still sends a signal.',
+    story: 'The lighthouse keeper left the lamp burning for someone who never surfaced.',
+    seconds: 95, base: 'lighthouse-memory.jpg', altered: 'lighthouse-memory-altered.png',
+    seams: [
+      { id: 'beam', label: 'The lighthouse beam points the other way', x: 243, y: 77, r: 38 },
+      { id: 'porthole-middle', label: 'A middle porthole has gone dark', x: 429, y: 202, r: 16 },
+      { id: 'porthole-lower', label: 'A lower porthole has gone dark', x: 429, y: 251, r: 16 },
+      { id: 'fish', label: 'One fish has turned from silver to gold', x: 153, y: 180, r: 17 },
+      { id: 'bubble', label: 'A new breath of air has surfaced', x: 299, y: 138, r: 15 },
+      { id: 'coral', label: 'A coral branch has turned sea-green', x: 547, y: 264, r: 17 },
+      { id: 'starfish', label: 'The starfish remembers a cooler colour', x: 484, y: 340, r: 20 },
+      { id: 'anchor', label: "The anchor's crown ring has turned blue-green", x: 277, y: 308, r: 17 },
+    ],
+  },
+  {
+    id: 'clockmakers-dawn', number: '04', short: 'Last Dawn',
+    title: "The Clockmaker's Last Dawn",
+    note: 'The clockmaker built a dawn that would arrive only once. Someone moved the hands.',
+    story: 'When the final seam is mended, the four fragments will remember each other.',
+    seconds: 90, base: 'clockmaker-memory.jpg', altered: 'clockmaker-memory-altered.png',
+    seams: [
+      { id: 'hands', label: 'The wall clock has jumped to another hour', x: 271, y: 135, r: 18 },
+      { id: 'gear', label: 'A brass gear has turned backward', x: 431, y: 162, r: 21 },
+      { id: 'bird', label: 'The bird has vanished from the windowsill', x: 354, y: 189, r: 18 },
+      { id: 'candle', label: 'The candle flame has gone cold', x: 318, y: 240, r: 16 },
+      { id: 'pane', label: 'A windowpane has turned blue', x: 385, y: 126, r: 15 },
+      { id: 'seal', label: 'A red wax seal has appeared on the letter', x: 378, y: 266, r: 14 },
+      { id: 'vial', label: 'A tincture vial has turned sea-blue', x: 370, y: 241, r: 15 },
+      { id: 'sunray', label: 'The rising sun has gained a new ray', x: 534, y: 120, r: 16 },
+    ],
+  },
+];

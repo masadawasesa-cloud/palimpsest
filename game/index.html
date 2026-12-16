@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PALIMPSEST — The Museum of Missing Moments</title>
+<meta name="description" content="A spot-the-difference game about restoring altered memories. Four illustrated dioramas, eight seams in each.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span class="brand-name">PALIMPSEST</span>
+      <span class="brand-sub">MUSEUM OF MISSING MOMENTS</span>
+    </div>
+    <div class="top-actions">
+      <button id="soundBtn" type="button" aria-pressed="false">♪ SOUND OFF</button>
+      <button id="pauseBtn" type="button">❚❚ PAUSE</button>
+    </div>
+  </header>
+
+  <section class="case-head">
+    <div>
+      <p class="kicker" id="caseKicker">MEMORY 01 / 04 · RESTORING</p>
+      <h1 id="caseTitle">The City That Forgot Its Moon</h1>
+      <p class="case-note" id="caseNote"></p>
+    </div>
+    <div class="counter-box" aria-live="polite">
+      <span class="counter-label">SEAMS REMAINING</span>
+      <span class="counter-big" id="remainBig">8</span>
+      <span class="counter-sub" id="foundSub">0 / 8 FOUND</span>
+    </div>
+  </section>
+
+  <section class="panels">
+    <figure class="panel">
+      <figcaption><span class="panel-tag">01 · THE FIRST MEMORY</span><span class="panel-state">ARCHIVED</span></figcaption>
+      <div class="stage" id="stageA" tabindex="0" role="button" aria-label="First memory record. Click where a detail differs.">
+        <img id="imgA" alt="" draggable="false">
+        <div class="markers" id="markersA"></div>
+        <div class="reticle" id="reticleA" hidden></div>
+      </div>
+    </figure>
+    <div class="spine" aria-hidden="true"><span id="spineCount">8</span></div>
+    <figure class="panel">
+      <figcaption><span class="panel-tag">02 · THE ALTERED MEMORY</span><span class="panel-state warn">UNVERIFIED</span></figcaption>
+      <div class="stage" id="stageB" tabindex="0" role="button" aria-label="Altered memory record. Click where a detail differs.">
+        <img id="imgB" alt="" draggable="false">
+        <div class="markers" id="markersB"></div>
+        <div class="reticle" id="reticleB" hidden></div>
+      </div>
+    </figure>
+  </section>
+
+  <section class="hud">
+    <div class="ledger" id="ledger" aria-label="Restoration ledger"></div>
+    <div class="hud-right">
+      <div class="integrity">
+        <span>MEMORY INTEGRITY</span>
+        <div class="bar"><i id="integrityFill"></i></div>
+      </div>
+      <div class="clock" id="clock">1:45</div>
+      <button id="hintBtn" type="button">✦ CALL THE ECHO <kbd>H</kbd><small id="hintCount">2 echoes</small></button>
+    </div>
+  </section>
+
+  <nav class="route" id="route" aria-label="Restoration route"></nav>
+  <p class="keys">Click either record · <kbd>←↑↓→</kbd> move · <kbd>A</kbd>/<kbd>D</kbd> switch record · <kbd>Enter</kbd> mark · <kbd>H</kbd> echo · <kbd>P</kbd> pause · <kbd>M</kbd> sound</p>
+  <p class="toast" id="toast" role="status"></p>
+</main>
+
+<div class="modal-backdrop" id="modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <p class="kicker" id="modalKicker">MEMORY RESTORED</p>
+    <h2 id="modalTitle">The seam holds.</h2>
+    <p id="modalBody"></p>
+    <p class="modal-stats" id="modalStats"></p>
+    <button id="modalBtn" type="button">CONTINUE</button>
+  </div>
+</div>
+
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>
